@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Language Learning App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <h1>Learn Spanish 🇪🇸</h1>
+        
+        <!-- Flashcard Box -->
+        <div class="flashcard">
+            <p class="category">Topic: Everyday Phrases</p>
+            <h2 id="foreign-word">Hola</h2>
+            
+            <!-- Hidden by default, revealed on click -->
+            <div id="translation-box" class="hidden">
+                <hr>
+                <p id="english-translation">Hello</p>
+            </div>
+        </div>
+
+        <!-- Interactive Buttons -->
+        <div class="button-group">
+            <button id="speak-btn">🔊 Listen</button>
+            <button id="reveal-btn">👁️ Reveal Translation</button>
+            <button id="next-btn">Next Word ➡️</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
